@@ -11,19 +11,21 @@ On the side, I am also a track and field coach for multiple years after training
 
 ## Fluent technologies
 
-- React
+- React (Tanstack/start - React-router)
+- Astro
 - Node.js
+- Effect
 
 ## IDE of choice
 
-[neovim](https://github.com/theyoxy/nvim) - For most of the development needed where there is a lsp support for the language
-[Jetbrains](https://jetbrains.com) suite - For other stuffs, mainly [Datagrip](https://www.jetbrains.com/datagrip/) for database management and [Idea](https://jetbrains.com/idea) for Kotlin/JVM languages.
+- [neovim](https://github.com/theyoxy/nvim) - For most of the development needed where there is a lsp support for the language
+- [Jetbrains](https://jetbrains.com) suite - For other stuffs, mainly [Datagrip](https://www.jetbrains.com/datagrip/) for database management and [Idea](https://jetbrains.com/idea) for Kotlin/JVM languages.
 
 ## Additional links
 
-- [Personal website](https://theyoxy.be)
-- [Photographer's Portfolio](https://floflotographie.be)
-- [Invoicify - My peppol's compliant invoicing solution](https://invoicify.be)
+- [Personal website](https://theyoxy.be?utm_source=github)
+- [Photographer's Portfolio](https://floflotographie.be?utm_source=github)
+- [Invoicify - My peppol's compliant invoicing solution](https://invoicify.be?utm_source=github)
 
 [1.2]: http://i.imgur.com/wWzX9uB.png "twitter icon without padding"
 [1]: http://www.twitter.com/theyoxy
